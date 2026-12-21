@@ -19,8 +19,7 @@
 <script>
 const encode=q=>encodeURIComponent(q);
 const sources=[
- {name:'Amazon US',initial:'a',kind:'Lowest price first',url:q=>`https://www.amazon.com/s?k=${encode(q)}&s=price-asc-rank`,desc:'Amazon product listings sorted by price, low to high.'},
- {name:'Amazon UAE',initial:'a',kind:'Lowest price first · AED',url:q=>`https://www.amazon.ae/s?k=${encode(q)}&s=price-asc-rank`,desc:'UAE listings sorted by price, low to high.'},
+ {name:'Amazon.ae',initial:'a',kind:'Lowest price first · AED',url:q=>`https://www.amazon.ae/s?k=${encode(q)}&s=price-asc-rank`,desc:'Amazon UAE listings sorted by price, low to high.'},
  {name:'Walmart',initial:'W',kind:'Lowest price first',url:q=>`https://www.walmart.com/search?q=${encode(q)}&sort=price_low`,desc:'Walmart listings sorted by price, low to high.'},
  {name:'eBay',initial:'e',kind:'Price + shipping lowest first',url:q=>`https://www.ebay.com/sch/i.html?_nkw=${encode(q)}&_sop=15`,desc:'Listings ordered by price plus shipping, lowest first.'},
  {name:'Etsy',initial:'E',kind:'Lowest price first',url:q=>`https://www.etsy.com/search?q=${encode(q)}&order=price_asc`,desc:'Etsy search results ordered by lowest price.'},
